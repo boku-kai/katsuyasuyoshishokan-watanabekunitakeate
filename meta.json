@@ -1,0 +1,96 @@
+{
+ "id": "w322",
+ "repo": "katsuyasuyoshishokan-watanabekunitakeate",
+ "repository": "https://github.com/boku-kai/katsuyasuyoshishokan-watanabekunitakeate",
+ "title": "勝安芳書簡 渡辺国武宛",
+ "writer": "勝海舟",
+ "script": "行書・草書",
+ "era": "幕末・明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/11609738",
+   "title": "勝安芳書簡 渡辺国武宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11609738",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11609738/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11609738/images/001.jpg",
+     "thumb": "ndl/11609738/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/11609738/R0000001",
+     "width": 7440,
+     "height": 3905,
+     "rect": [
+      3150,
+      100,
+      1110,
+      3000
+     ]
+    },
+    {
+     "file": "ndl/11609738/images/004.jpg",
+     "thumb": "ndl/11609738/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/11609738/R0000004",
+     "width": 7440,
+     "height": 3905,
+     "rect": [
+      900,
+      250,
+      4800,
+      2850
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/11609739",
+   "title": "勝安芳書簡 渡辺国武宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11609739",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11609739/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11609739/images/001.jpg",
+     "thumb": "ndl/11609739/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/11609739/R0000001",
+     "width": 5331,
+     "height": 3854,
+     "rect": [
+      2220,
+      100,
+      1100,
+      2930
+     ]
+    },
+    {
+     "file": "ndl/11609739/images/002.jpg",
+     "thumb": "ndl/11609739/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/11609739/R0000002",
+     "width": 5331,
+     "height": 3854,
+     "rect": [
+      2270,
+      150,
+      1100,
+      2900
+     ]
+    }
+   ]
+  }
+ ]
+}
